@@ -1,7 +1,8 @@
 # attributionkit/runtime
 
-> **Pre-release — nothing is published here yet.**
+> [!IMPORTANT]
+> **Development has moved to the consolidated [attributionkit/attribution](https://github.com/attributionkit/attribution) repository.**
 
-This repository will hold the template source of the small, open-source Swift conversion runtime that the attribution.sh compiler generates into customer apps. It is public so the code that ships inside your build is auditable at a readable URL. It is versioned independently; the runtime version and schema hash are embedded in every generated build, and the compiler pins the version it generates from.
+The open-source Swift runtime now lives in [`native/AttributionCore`](https://github.com/attributionkit/attribution/tree/main/native/AttributionCore), beside the CLI, Expo module, contracts, agent skill, and verification action it ships with. This repository remains available as a pointer and is not a separate implementation or release source.
 
-Part of [attribution.sh](https://attribution.sh) — an attribution configuration compiler and evidence-backed production monitor for iOS.
+Start with the consolidated repository or its [v0.1.0-preview.1 release](https://github.com/attributionkit/attribution/releases/tag/v0.1.0-preview.1).
